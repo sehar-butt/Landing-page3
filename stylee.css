@@ -1,0 +1,45 @@
+/* Custom Pink Theme */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff0f5;
+  color: #333;
+}
+
+.contact-section {
+  padding: 60px 0;
+  background-color: #ffe6f0;
+  border-top: 5px solid #ff69b4;
+}
+
+h2 {
+  color: #3d2b34;
+  font-weight: bold;
+}
+
+.btn-pink {
+  background-color:  #eb93bf;
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-pink:hover {
+  background-color: #e0559b;
+}
+
+.form-label {
+  color:   #3d2b34;
+}
+
+input,
+textarea {
+  border: 1px solid #ffb6c1;
+  box-shadow: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #eb93bf;
+  outline: none;
+  box-shadow: 0 0 5px rgba(255, 105, 180, 0.5);
+}

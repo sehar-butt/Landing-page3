@@ -1,0 +1,77 @@
+/* General Styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff0f5;
+  color: #333;
+}
+
+/* Hero Section */
+.products-hero {
+  background: linear-gradient(to right, #ffc0cb, #ffe4e1);
+  color: #6d214f;
+}
+
+.products-hero h1 {
+  font-weight: bold;
+}
+
+.products-hero p {
+  font-size: 1.2rem;
+}
+
+/* Product Grid */
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card-img-top {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-weight: bold;
+  color: #d63384;
+}
+
+.card-text {
+  font-size: 1rem;
+}
+
+.price {
+  font-size: 1.1rem;
+  color: #ff69b4;
+  font-weight: bold;
+}
+
+/* Button */
+.btn-pink {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-pink:hover {
+  background-color: #e0559b;
+}
+
+/* Footer */
+.footer {
+  background-color: #f8d7da;
+  color: #8a2c47;
+}
